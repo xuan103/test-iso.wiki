@@ -10,6 +10,8 @@ Document. Please refer to [Markdown: Syntax][eng-doc]. -->
 
 <!--網頁連結： [eng-doc]:http://daringfireball.net/projects/markdown/syntax -->
 
+* * *
+
 ## 目錄
 
 *   [概述](#overview)
@@ -32,19 +34,6 @@ Document. Please refer to [Markdown: Syntax][eng-doc]. -->
 
 <h2 id="overview">概述</h2>
 
-<h3 id="Why">為什麼定制LiveCD</h3>
-
-可能希望將 Ubuntu Desktop LiveCD 定制為：
-
-<li>製作自己的Ubuntu發行版
-<li>展示特定的應用程序
-<li>本地化為某種語言
-<li>刪除軟件包
-<li>添加軟件包
-<li>更新軟件包
-<li>更改系統默認設置（主題，圖標，桌面背景，面板，瀏覽器主頁等）
-
-
 Markdown 的目標是實現「易讀易寫」。
 
 不過最需要強調的便是它的可讀性。一份使用 Markdown 格式撰寫的文件應該可以直接以純文字發佈，並且看起來不會像是由許多標籤或是格式指令所構成。Markdown 語法受到一些既有 text-to-HTML 格式的影響，包括 [Setext] [1]、[atx] [2]、[Textile] [3]、[reStructuredText] [4]、[Grutatext] [5] 和 [EtText] [6]，然而最大靈感來源其實是純文字的電子郵件格式。
@@ -58,19 +47,7 @@ Markdown 的目標是實現「易讀易寫」。
 
 因此 Markdown 的語法全由標點符號所組成，並經過嚴謹慎選，是為了讓它們看起來就像所要表達的意思。像是在文字兩旁加上星號，看起來就像\*強調\*。Markdown 的清單看起來，嗯，就是清單。假如你有使用過電子郵件，區塊引言看起來就真的像是引用一段文字。
 
-<h3 id="System">系統要求</h3>
 
-<li>至少3-5 GB的可用空間 </li>
-
-<li>至少512 MB RAM和1 GB交換空間（推薦）</li>
-
-<li>支持squashfs的Ubuntu內核（自Ubuntu 6.06起出現）</li>
-
-<li>QEMU / KVM，VirtualBox 或 VMware進行測試（可選）</li>
-
-<li>squashfs-tools，解壓縮並重新編譯“實時”文件系統 </li>
-
-<li>genisoimage，以編譯新的ISO映像 </li>
 
 Markdown 的語法有個主要的目的：用來作為一種網路內容的*寫作*用語言。
 
