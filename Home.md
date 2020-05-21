@@ -1,37 +1,34 @@
-Markdown 文件
+mini ISO ＆ live CD on Docker
 ==================
 
-![Markdown](https://markdown.tw/images/208x128.png)
+ <!--圖片顯示： ![Markdown](https://markdown.tw/images/208x128.png) -->
 
-**NOTE:** This is Traditional Chinese Edition Document of
+ <!--**NOTE:** This is Traditional Chinese Edition Document of
 Markdown Syntax. If you are seeking for English Edition 
-Document. Please refer to [Markdown: Syntax][eng-doc].
+Document. Please refer to [Markdown: Syntax][eng-doc]. -->
 
-[eng-doc]:http://daringfireball.net/projects/markdown/syntax
+<!--網頁連結： [eng-doc]:http://daringfireball.net/projects/markdown/syntax -->
 
-Markdown: Syntax
+Directory
 ================
 
 *   [概述](#overview)
-    *   [哲學](#philosophy)
-    *   [行內 HTML](#html)
-    *   [特殊字元自動轉換](#autoescape)
-*   [區塊元素](#block)
-    *   [段落和換行](#p)
-    *   [標題](#header)
-    *   [區塊引言](#blockquote)
-    *   [清單](#list)
-    *   [程式碼區塊](#precode)
-    *   [分隔線](#hr)
-*   [區段元素](#span)
-    *   [連結](#link)
-    *   [強調](#em)
-    *   [程式碼](#code)
-    *   [圖片](#img)
+    *   [為什麼定制LiveCD](#Why)
+    *   [系統要求](#System)
+    *   [安裝先決條件](#Install)
+*   [獲取基本系統](#base system)
+    *   [提取 CD .iso 內容](#iso)
+    *   [解壓縮桌面系統](#Desktop)
+    *   [準備 chroot](#chroot)
+*   [客制化](#Customizations)
+    *   [Apt](#Apt)
+    *   [定制限制](#limits)
+    *   [高級定制](#img)
+    *   [高級定制](#img)
 *   [其它](#misc)
     *   [跳脫字元](#backslash)
     *   [自動連結](#autolink)
-*   [感謝](#acknowledgement)
+*   [參考文獻](#references)
 
 **注意：**這份文件是用 Markdown 寫的，你可以[看看它的原始檔][src] 。
 
@@ -41,7 +38,18 @@ Markdown: Syntax
 
 <h2 id="overview">概述</h2>
 
-<h3 id="philosophy">哲學</h3>
+<h3 id="Why">為什麼定制LiveCD</h3>
+
+可能希望將 Ubuntu Desktop LiveCD 定制為：
+
+<li>製作自己的Ubuntu發行版
+<li>展示特定的應用程序
+<li>本地化為某種語言
+<li>刪除軟件包
+<li>添加軟件包
+<li>更新軟件包
+<li>更改系統默認設置（主題，圖標，桌面背景，面板，瀏覽器主頁等）
+
 
 Markdown 的目標是實現「易讀易寫」。
 
@@ -56,7 +64,19 @@ Markdown 的目標是實現「易讀易寫」。
 
 因此 Markdown 的語法全由標點符號所組成，並經過嚴謹慎選，是為了讓它們看起來就像所要表達的意思。像是在文字兩旁加上星號，看起來就像\*強調\*。Markdown 的清單看起來，嗯，就是清單。假如你有使用過電子郵件，區塊引言看起來就真的像是引用一段文字。
 
-<h3 id="html">行內 HTML</h3>
+<h3 id="System">系統要求</h3>
+
+<li>至少3-5 GB的可用空間 </li>
+
+<li>至少512 MB RAM和1 GB交換空間（推薦）</li>
+
+<li>支持squashfs的Ubuntu內核（自Ubuntu 6.06起出現）</li>
+
+<li>QEMU / KVM，VirtualBox 或 VMware進行測試（可選）</li>
+
+<li>squashfs-tools，解壓縮並重新編譯“實時”文件系統 </li>
+
+<li>genisoimage，以編譯新的ISO映像 </li>
 
 Markdown 的語法有個主要的目的：用來作為一種網路內容的*寫作*用語言。
 
@@ -703,13 +723,13 @@ Markdown 支援在下面這些符號前面加上反斜線來幫助插入普通�
     .   英文句點
     !   驚嘆號
 
-<h2 id="acknowledgement">感謝</h2>
+<h2 id="references">參考文獻</h2>
 
-感謝 [leafy7382][] 協助翻譯，[hlb][]、[Randylien][] 幫忙潤稿，[ethantw][] 的[漢字標準格式・CSS Reset][]， [WM][] 回報文字錯誤。
+- https://help.ubuntu.com/community/LiveCDCustomization
 
-[leafy7382]:https://twitter.com/#!/leafy7382
+<!-- [leafy7382]:https://twitter.com/#!/leafy7382
 [hlb]:http://iamhlb.com/
 [Randylien]:http://twitter.com/randylien
 [ethantw]:https://twitter.com/#!/ethantw
 [漢字標準格式・CSS Reset]:http://ethantw.net/projects/han/
-[WM]:http://kidwm.net/
+[WM]:http://kidwm.net/ -->
